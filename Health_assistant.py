@@ -8,6 +8,12 @@ st.set_page_config(
     page_title="Health Chatbot",
     page_icon="⚕️"
 )
+col1, col2, col3 =st.columns([1, 4, 1])
+with col1:
+    st.image("innomatics_logo.png", width=500)
+
+with col3:
+    st.image("clg_logo.jpg", width=500)
 
 st.title("⚕️ Health Assistant")
 st.caption("Ask general Health-related Questions.")
